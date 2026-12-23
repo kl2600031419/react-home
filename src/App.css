@@ -6,21 +6,10 @@
 }
 
 h1 {
-  background: linear-gradient(
-    90deg,
-    #ff6b6b,
-    #c084fc,
-    #f9a826
-  );
-
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-
   font-size: 65px;
   font-weight: bold;
-  text-shadow: 0 3px 15px rgba(192, 132, 252, 0.15);
   margin-bottom:20px;
+  color:#f97316;
 }
 
 button {
